@@ -160,6 +160,15 @@
 #include <system/diagnostics/trace_listener.h>
 #include <system/do_try_finally.h>
 #include <system/double.h>
+#include <drawing/point_f.h>
+#include <drawing/bitmap.h>
+#include <drawing/brush.h>
+#include <drawing/brushes.h>
+#include <drawing/drawing2d/fill_mode.h>
+#include <drawing/drawing2d/graphics_path.h>
+#include <drawing/drawing2d/smoothing_mode.h>
+#include <drawing/graphics.h>
+#include <drawing/imaging/image_format.h>
 #include <system/dummy_classes.h>
 #include <system/dynamic_weak_ptr.h>
 #include <system/enum.h>

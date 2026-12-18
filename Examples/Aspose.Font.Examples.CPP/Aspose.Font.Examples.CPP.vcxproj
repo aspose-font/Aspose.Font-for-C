@@ -199,6 +199,9 @@
     <Text Include="../ReadMe.txt" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="source\Arabic\ArabicExamples.cpp" />
+    <ClInclude Include="include\aspose_pch.h" />
+    <ClInclude Include="source\Arabic\ArabicExamples.h" />
     <ClCompile Include="source\BaseExamples.cpp" />
     <ClInclude Include="source\BaseExamples.h" />
     <ClCompile Include="source\ConvertFont\ConvertCff.cpp" />
@@ -217,6 +220,8 @@
     <ClInclude Include="source\ConvertFont\ConvertWoffToTtf.h" />
     <ClCompile Include="source\ConvertFont\ConvertWoffToWoff2.cpp" />
     <ClInclude Include="source\ConvertFont\ConvertWoffToWoff2.h" />
+    <ClCompile Include="source\Glyphs\GlyphMetrics.cpp" />
+    <ClInclude Include="source\Glyphs\GlyphMetrics.h" />
     <ClCompile Include="source\IExamples.cpp" />
     <ClInclude Include="source\IExamples.h" />
     <ClCompile Include="source\Licensing\SetLicenseFromFile.cpp" />
@@ -229,12 +234,22 @@
     <ClInclude Include="source\LoadFont\LoadFontBase.h" />
     <ClCompile Include="source\LoadFont\LoadTtf.cpp" />
     <ClInclude Include="source\LoadFont\LoadTtf.h" />
-    <ClCompile Include="source\Glyphs\GlyphMetrics.cpp" />
-    <ClInclude Include="source\Glyphs\GlyphMetrics.h" />
     <ClCompile Include="source\Metadata\MetadataExamples.cpp" />
     <ClInclude Include="source\Metadata\MetadataExamples.h" />
     <ClCompile Include="source\Program.cpp" />
     <ClInclude Include="source\Program.h" />
+    <ClCompile Include="source\Rendering\CustomTextRendering.cpp" />
+    <ClInclude Include="source\Rendering\CustomTextRendering.h" />
+    <ClCompile Include="source\Rendering\GlyphOutlinePainter.cpp" />
+    <ClInclude Include="source\Rendering\GlyphOutlinePainter.h" />
+    <ClCompile Include="source\Rendering\Rendering1.cpp" />
+    <ClInclude Include="source\Rendering\Rendering1.h" />
+    <ClCompile Include="source\Rendering\Rendering2.cpp" />
+    <ClInclude Include="source\Rendering\Rendering2.h" />
+    <ClCompile Include="source\Rendering\TextRendering.cpp" />
+    <ClInclude Include="source\Rendering\TextRendering.h" />
+    <ClCompile Include="source\Rendering\Type1TextRendering.cpp" />
+    <ClInclude Include="source\Rendering\Type1TextRendering.h" />
     <ClCompile Include="aspose_pch.cpp">
       <PrecompiledHeader>Create</PrecompiledHeader>
     </ClCompile>
@@ -244,14 +259,14 @@
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
-    <Import Project="..\packages\CodePorting.Translator.Cs2Cpp.Framework.23.4.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets" Condition="Exists('..\packages\CodePorting.Translator.Cs2Cpp.Framework.23.4.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets')" />
-    <Import Project="..\packages\Aspose.Font.Cpp.23.4.0\build\native\aspose.font.cpp.targets" Condition="Exists('..\packages\Aspose.Font.Cpp.23.4.0\build\native\aspose.font.cpp.targets')" />
+    <Import Project="..\packages\CodePorting.Translator.Cs2Cpp.Framework.26.11.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets" Condition="Exists('..\packages\CodePorting.Translator.Cs2Cpp.Framework.26.11.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets')" />
+    <Import Project="..\packages\Aspose.Font.Cpp.26.11.0\build\native\aspose.font.cpp.targets" Condition="Exists('..\packages\Aspose.Font.Cpp.26.11.0\build\native\aspose.font.cpp.targets')" />
   </ImportGroup>
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
     <PropertyGroup>
       <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
     </PropertyGroup>
-    <Error Condition="!Exists('..\packages\CodePorting.Translator.Cs2Cpp.Framework.23.4.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\CodePorting.Translator.Cs2Cpp.Framework.23.4.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets'))" />
-    <Error Condition="!Exists('..\packages\Aspose.Font.Cpp.23.4.0\build\native\aspose.font.cpp.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Aspose.Font.Cpp.23.4.0\build\native\aspose.font.cpp.targets'))" />
+    <Error Condition="!Exists('..\packages\CodePorting.Translator.Cs2Cpp.Framework.26.11.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\CodePorting.Translator.Cs2Cpp.Framework.26.11.0\build\native\CodePorting.Translator.Cs2Cpp.Framework.targets'))" />
+    <Error Condition="!Exists('..\packages\Aspose.Font.Cpp.26.11.0\build\native\aspose.font.cpp.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Aspose.Font.Cpp.26.11.0\build\native\aspose.font.cpp.targets'))" />
   </Target>
 </Project>

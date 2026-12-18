@@ -2,5 +2,7 @@
 *.lib
 *.exe
 Debug
-*_out.*
+out
 *.lic
+packages
+.vs

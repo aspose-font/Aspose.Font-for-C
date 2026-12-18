@@ -2,6 +2,8 @@
 
 #include <system/array.h>
 
+int main(int, char**);
+
 namespace Aspose {
 
 namespace Font {
@@ -15,10 +17,20 @@ class Program : public System::Object
     
     typedef ::System::BaseTypesInfo<BaseType> ThisTypeBaseTypesInfo;
     RTTI_INFO_DECL();
- 
-public:
+    
+    friend int ::main(int, char**);
+    
+protected:
 
-    static void Main(System::ArrayPtr<System::String> args);
+    #if defined(__DBG_FOR_EACH_MEMBER)
+    void DBG_for_each_member(System::DBG::for_each_member_visitor &visitor) const override;
+    const char* DBG_class_name() const override { return "Program"; }
+    #endif
+    
+    
+private:
+
+    static void Main(const System::ArrayPtr<System::String>& args);
     
 };
 
