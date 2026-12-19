@@ -48,7 +48,7 @@ BaseExamples::BaseExamples(System::String folderName)
     //---------------------------------------------------------Self Reference
     
     dataDir = System::IO::Path::Combine(System::MakeArray<System::String>({System::Environment::get_CurrentDirectory(), u"..", u"Data"}));
-    outputDir = System::IO::Path::Combine(System::MakeArray<System::String>({System::Environment::get_CurrentDirectory(), u"Out", folderName}));
+    outputDir = System::IO::Path::Combine(System::MakeArray<System::String>({System::Environment::get_CurrentDirectory(), u"tests-out", folderName}));
     licenseDir = System::IO::Path::Combine(dataDir, u"License");
     
     if (!System::IO::Directory::Exists(outputDir))

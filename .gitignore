@@ -2,7 +2,7 @@
 *.lib
 *.exe
 Debug
-out
+tests-out
 *.lic
 packages
 .vs
